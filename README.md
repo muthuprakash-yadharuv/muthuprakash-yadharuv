@@ -81,3 +81,23 @@ Hiring for a SOC Analyst L1 / Security Analyst role? I would love to talk.
 <sub>`root@muthuprakash:~# echo "stay curious, stay secure"`</sub>
 
 </div>
+
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Featured Projects
+
+| Project | What it does |
+|---|---|
+| [Login Brute-force Log Analyzer](https://github.com/muthuprakash-yadharuv/login-bruteforce-log-analyzer) | Detects brute-force attempts from authentication logs |
+| [Phishing URL Checker](https://github.com/muthuprakash-yadharuv/phishing-url-checker) | Flags suspicious URLs using heuristic checks |
+| [Network Port Scanner](https://github.com/muthuprakash-yadharuv/network-port-scanner) | Scans hosts for open ports and services |
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muthuprakash-yadharuv)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222?style=for-the-badge&logo=githubpages&logoColor=white)](https://muthuprakash-yadharuv.github.io/)
