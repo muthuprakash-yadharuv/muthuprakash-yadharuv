@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="200" viewBox="0 0 830 200" role="img" aria-label="Terminal: Muthu Prakash, cyber security analyst, open to work">
+<style>
+  .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:14px}
+  .d{fill:#7c8aa5}.g{fill:#ff6b5e}.c{fill:#22d3ee}.w{fill:#e8ecf4}.ok{fill:#34d399}
+  .r{animation:t 1.1s steps(46) forwards;width:0}
+  .r1{animation-delay:.3s}.r2{animation-delay:1.9s}.r3{animation-delay:3.5s}
+  @keyframes t{to{width:780px}}
+  .cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+</style>
+<defs>
+ <clipPath id="a"><rect class="r r1" x="22" y="56" height="24"/></clipPath>
+ <clipPath id="b"><rect class="r r2" x="22" y="96" height="24"/></clipPath>
+ <clipPath id="c"><rect class="r r3" x="22" y="136" height="24"/></clipPath>
+</defs>
+<rect x="1" y="1" width="828" height="198" rx="12" fill="#0a0c12" stroke="#2a3140"/>
+<rect x="1" y="1" width="828" height="34" rx="12" fill="#10131b"/><rect x="1" y="22" width="828" height="13" fill="#10131b"/>
+<circle cx="22" cy="18" r="5" fill="#ff5f57"/><circle cx="40" cy="18" r="5" fill="#febc2e"/><circle cx="58" cy="18" r="5" fill="#28c840"/>
+<text class="m d" x="415" y="22" text-anchor="middle">muthuprakash@soc: ~/profile</text>
+<g class="m" clip-path="url(#a)"><text x="22" y="74"><tspan class="g">$ </tspan><tspan class="c">whoami</tspan><tspan class="w">   muthuprakash-yadharuv, cyber security analyst (fresher)</tspan></text></g>
+<g class="m" clip-path="url(#b)"><text x="22" y="114"><tspan class="g">$ </tspan><tspan class="c">cat focus.txt</tspan><tspan class="w">   SOC monitoring | log analysis | incident triage</tspan></text></g>
+<g class="m" clip-path="url(#c)"><text x="22" y="154"><tspan class="g">$ </tspan><tspan class="c">./status</tspan><tspan class="ok">   [OK] open to work | immediate joiner | open to relocate</tspan></text></g>
+<rect class="cur" x="22" y="170" width="9" height="16" fill="#ff3b30"/>
+</svg>
